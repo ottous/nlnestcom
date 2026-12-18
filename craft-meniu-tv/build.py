@@ -113,6 +113,7 @@ main{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr 1fr;column-g
 .promo .big .pr{font-size:1.15em}
 .lg{display:flex;flex-direction:column;align-items:center;margin-bottom:.4em}
 .lg .logo{font-size:4.4em;line-height:.95}.lg .tag{font-size:.72em;margin-top:-.15em}
+.lgimg{width:14em;display:block}
 .lg .soc{font-weight:600;font-size:.55em;letter-spacing:.08em;color:rgba(243,233,214,.5);margin-top:.9em}
 .lg .leg{font-weight:600;font-size:.55em;letter-spacing:.08em;color:rgba(243,233,214,.5);margin-top:.2em}
 .lg .soc2{font-weight:600;font-size:.55em;letter-spacing:.08em;color:rgba(243,233,214,.5);margin-top:.2em}
@@ -125,7 +126,7 @@ footer em{font-style:normal;color:#ebbb4a}
 
 def render_cat(c):
     if c.get("logo"):
-        return ('<div class="lg"><div class="logo">Craft</div><div class="tag">COFFEE &amp; MORE</div>'
+        return ('<div class="lg"><img class="lgimg" src="logo-craft.png" alt="Craft Coffee &amp; More">'
                 '<div class="soc">Facebook: Craft cofe&amp;more · Instagram: Craft Coffee &amp; More</div>'
                 '<div class="soc2">TikTok: @craft.coffee · Prețuri în <em>lei</em></div></div>')
     if c.get("promo"):
