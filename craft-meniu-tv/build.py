@@ -25,7 +25,7 @@ SCREENS = {
       I("Cappuccino + Croissant" + STAR, 15), I("Cappuccino + Apă", 15),
       I("XXL Caffe Latte", 20, "400ml")]},
     {"t": "Calde", "items": [
-      I("Ciocolată Caldă", 16, "200ml"), I("Ceai Natural", 12, "400ml")]},
+      I("Ciocolată Caldă", 16, "200ml · diverse arome"), I("Ceai Natural", 12, "400ml · diverse arome")]},
    ],
    [
     {"t": "Cool Drink", "items": [
@@ -49,17 +49,17 @@ SCREENS = {
       I("Heineken", 12, "330ml"), I("Heineken 0.0%", 11, "330ml"),
       I("Radler Ciuc", 10, "500ml")]},
     {"t": "Spirtoase", "note": "50ml", "items": [
-      I("Jameson Irish", 14), I("Jack Daniel's No.7", 16), I("Chivas Regal 12 yo", 18),
+      I("Jameson Irish", 14), I("Jack Daniel's Old No.7", 16), I("Chivas Regal 12 yo", 18),
       I("Absolut Blue", 10), I("Absolut Raspberry", 12), I("Finlandia", 10),
       I("Bacardi", 14), I("Metaxa 7*", 14)]},
     {"t": "Vin", "items": [
       I("Vin Alb Sec / Roze", 15, "pahar 200ml"), I("Prosecco", 20, "pahar 200ml"),
-      I("Vin Alb · Roșu · Roze", 80, "sticlă"), I("Prosecco Terra di Marca", 100, "sticlă")]},
+      I("Vin Alb · Roșu · Roze", 80, "sticlă 750ml"), I("Prosecco Terra di Marca", 100, "sticlă 750ml")]},
     {"t": "Cocktails", "items": [
       I("Cuba Libre", 22, "200ml", "Bacardi, gheață, lime, cola"),
-      I("Mojito", 22, "300ml", "Rom, zahăr brun, lime, mentă"),
+      I("Mojito", 22, "300ml", "Rom, zahăr brun, lime, mentă, apă minerală"),
       I("Aperol Spritz", 24, "250ml", "Aperol, prosecco, apă minerală, portocală"),
-      I("Hugo", 24, "250ml", "Prosecco, sirop soc, lime, mentă")]},
+      I("Hugo", 24, "250ml", "Prosecco, sirop soc, lime, mentă, apă minerală")]},
    ],
   ]},
 }
