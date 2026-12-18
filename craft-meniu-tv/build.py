@@ -17,19 +17,20 @@ SCREENS = {
       I("Espresso", 8), I("Espresso Dublu", 14), I("Americano", 8),
       I("Cappuccino", 12), I("Macchiato", 9), I("Espresso cu Lapte", 9),
       I("Latte", 16), I("Flat White", 16),
-      I("Extra: Lapte Vegetal / Sirop", 2),
-      I("Fă-ți cafeaua ta", 18, "", "în ceașca ta, cu siropul și crema preferate")]},
+      I("Extra: Lapte Vegetal / Sirop", 2)]},
+    {"promo": True},
     {"t": "Happy Hour", "note": "15:00 – 17:00", "hl": True, "items": [
       I("Espresso", 6), I("Cappuccino", 10), I("Latte", 14)]},
     {"t": "Combo", "items": [
-      I("Cappuccino + Croissant" + STAR, 15), I("Cappuccino + Apă", 15),
+      I("Cappuccino + Croissant", 15), I("Cappuccino + Apă", 15),
       I("XXL Caffe Latte", 20, "400ml")]},
     {"t": "Calde", "items": [
       I("Ciocolată Caldă", 16, "200ml · diverse arome"), I("Ceai Natural", 12, "400ml · diverse arome")]},
    ],
    [
+    {"t": "Best Sellers", "items": [I("Cappuccino + Croissant", 15), I("Frappé", 16)]},
     {"t": "Cool Drink", "items": [
-      I("Iced Latte", 16), I("Frappé" + STAR, 16), I("Milkshake", 16), I("Ceai Natural", 20, "1l")]},
+      I("Iced Latte", 16), I("Frappé", 16), I("Milkshake", 16), I("Ceai Natural", 20, "1l")]},
     {"t": "Sweet & Snack", "items": [
       I("Croissant", 5), I("Croissant Umplut", 8), I("Chio Chips", 14), I("2 Nachos + Sos", 35)]},
     {"t": "Fresh", "note": "300ml", "items": [
@@ -40,26 +41,26 @@ SCREENS = {
       I("Gama Cola", 10, "250ml"), I("Gama Cappy Nectar", 12, "250ml"), I("Fuze Tea", 10, "250ml"),
       I("Red Bull", 12, "250ml"), I("Red Bull Ediții", 12, "250ml"), I("Burn", 10, "250ml"),
       I("Apă Dorna", 8, "330ml"), I("Apă Dorna", 14, "750ml")]},
-    {"t": "Shots", "note": "20ml", "items": [I("Tequila Camino", 7), I("Jägermeister", 7)]},
    ],
    [
     {"t": "Bere", "items": [
       I("Birra Moretti Draft", 8, "250ml"), I("Birra Moretti Draft", 12, "400ml"),
       I("Birra Moretti", 10, "sticlă 500ml"), I("Ciuc", 10, "sticlă 500ml"),
-      I("Heineken", 12, "330ml"), I("Heineken 0.0%", 11, "330ml"),
+      I("Heineken", 12, "330ml"), I("Heineken Fără Alcool", 11, "330ml"),
       I("Radler Ciuc", 10, "500ml")]},
     {"t": "Spirtoase", "note": "50ml", "items": [
       I("Jameson Irish", 14), I("Jack Daniel's Old No.7", 16), I("Chivas Regal 12 yo", 18),
       I("Absolut Blue", 10), I("Absolut Raspberry", 12), I("Finlandia", 10),
       I("Bacardi", 14), I("Metaxa 7*", 14)]},
-    {"t": "Vin", "items": [
-      I("Vin Alb Sec / Roze", 15, "pahar 200ml"), I("Prosecco", 20, "pahar 200ml"),
-      I("Vin Alb · Roșu · Roze", 80, "sticlă 750ml"), I("Prosecco Terra di Marca", 100, "sticlă 750ml")]},
-    {"t": "Cocktails", "items": [
+    {"t": "Shots", "note": "20ml", "items": [I("Tequila Camino", 7), I("Jägermeister", 7)]},
+    {"t": "Vin", "note": "la pahar rece de vară · la sticlă", "items": [
+      I("Vin Alb Sec", 15, "pahar 200ml"), I("Roze", 15, "pahar 200ml"), I("Prosecco", 20, "pahar 200ml"),
+      I("Vin Implicit Alb · Roșu · Roze", 80, "sticlă 750ml"), I("Prosecco Terra di Marca", 100, "sticlă 750ml")]},
+    {"t": "Cocktails of Summer", "note": "classic & forever young", "items": [
       I("Cuba Libre", 22, "200ml", "Bacardi, gheață, lime, cola"),
       I("Mojito", 22, "300ml", "Rom, zahăr brun, lime, mentă, apă minerală"),
       I("Aperol Spritz", 24, "250ml", "Aperol, prosecco, apă minerală, portocală"),
-      I("Hugo", 24, "250ml", "Prosecco, sirop soc, lime, mentă, apă minerală")]},
+      I("Hugo", 24, "250ml", "Prosecco, sirop soc, lime, mentă, apă minerală, decor")]},
    ],
   ]},
 }
@@ -105,14 +106,16 @@ main{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr 1fr;column-g
 .promo{border:2px solid rgba(58,176,160,.45);border-radius:.6em;padding:.6em .8em;
   background:linear-gradient(180deg,rgba(58,176,160,.12),rgba(58,176,160,.04));margin:0 -.8em}
 .promo h2{font-weight:800;font-size:1.02em;letter-spacing:.16em;color:#3fb4a3;text-transform:uppercase}
+.promo p b{color:#3fb4a3;font-weight:800;margin-right:.3em}
 .promo p{font-weight:500;font-size:.66em;line-height:1.35;color:rgba(243,233,214,.8);margin-top:.35em}
 .promo .big{display:flex;align-items:baseline;justify-content:space-between;margin-top:.3em}
-.promo .big b{font-weight:600}
+.promo .big b{font-weight:600;font-size:.8em}
 .promo .big .pr{font-size:1.15em}
 .lg{display:flex;flex-direction:column;align-items:center;margin-bottom:.4em}
 .lg .logo{font-size:4.4em;line-height:.95}.lg .tag{font-size:.72em;margin-top:-.15em}
 .lg .soc{font-weight:600;font-size:.55em;letter-spacing:.08em;color:rgba(243,233,214,.5);margin-top:.9em}
 .lg .leg{font-weight:600;font-size:.55em;letter-spacing:.08em;color:rgba(243,233,214,.5);margin-top:.2em}
+.lg .soc2{font-weight:600;font-size:.55em;letter-spacing:.08em;color:rgba(243,233,214,.5);margin-top:.2em}
 .lg em{font-style:normal;color:#ebbb4a}.st{color:#ebbb4a;font-size:.8em}
 footer{flex:none;display:flex;justify-content:space-between;align-items:center;margin-top:30px;
   font-weight:600;font-size:34px;color:rgba(243,233,214,.5);letter-spacing:.06em}
@@ -123,13 +126,15 @@ footer em{font-style:normal;color:#ebbb4a}
 def render_cat(c):
     if c.get("logo"):
         return ('<div class="lg"><div class="logo">Craft</div><div class="tag">COFFEE &amp; MORE</div>'
-                '<div class="soc">@craft.coffee · Craft Coffee &amp; More</div>'
-                '<div class="leg">Prețuri în <em>lei</em> · <b class="st">★</b> best seller</div></div>')
+                '<div class="soc">Facebook: Craft cofe&amp;more · Instagram: Craft Coffee &amp; More</div>'
+                '<div class="soc2">TikTok: @craft.coffee · Prețuri în <em>lei</em></div></div>')
     if c.get("promo"):
         return ('<div class="promo"><h2>Fă-ți cafeaua ta</h2>'
-                '<p>Alege tipul cafelei, siropul preferat (vanilie, caramel, alune) și crema de lapte. '
-                'Ai o ceașcă preferată? Las-o la noi!</p>'
-                '<div class="big"><b>Cafeaua ta, gustul tău</b><span class="pr">18</span></div></div>')
+                '<p><b>1</b> Tipul cafelei – alege cafeaua preferată<br>'
+                '<b>2</b> Siropul – vanilie, caramel, alune sau preferatul tău<br>'
+                '<b>3</b> Crema de lapte – pentru un plus de savoare</p>'
+                '<p>Ai o ceașcă preferată? Las-o la noi, iar data viitoare îți pregătim cafeaua direct în ea!</p>'
+                '<div class="big"><b>Cafeaua ta. Gustul tău. Ceașca ta.</b><span class="pr">18</span></div></div>')
     h = f'<div class="cat{" hl" if c.get("hl") else ""}"><div class="ct"><h2>{c["t"]}</h2>'
     if c.get("note"): h += f'<span>{c["note"]}</span>'
     h += '</div><div class="bar"></div>'
